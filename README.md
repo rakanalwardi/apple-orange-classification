@@ -21,6 +21,12 @@ Class labels:
 Dataset source:
 https://github.com/fruits-360/fruits-360-100x100
 
+Dataset credit: Fruits-360 by Mihai Oltean.
+
+Selected images were grouped into Apple and Orange classes.
+
+Dataset license: CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
 ## Models Implemented
 
 - Original Convolutional Neural Network (CNN)
